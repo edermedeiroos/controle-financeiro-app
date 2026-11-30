@@ -64,7 +64,7 @@ export default function ListaTransacoesScreen({ navigation }) {
   );
 
   function aplicarBusca() {
-    setBuscaAtiva(textoBusca);
+    setBuscaAtiva(textoBusca.trim());
   }
 
   function limparBusca() {

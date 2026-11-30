@@ -131,6 +131,7 @@ export default function CategoriasScreen() {
         <FlatList
           data={categorias}
           keyExtractor={(item) => String(item.id)}
+          keyboardShouldPersistTaps="handled"
           renderItem={({ item }) => (
             <View style={styles.item}>
               <Text style={styles.itemNome}>{item.nome}</Text>

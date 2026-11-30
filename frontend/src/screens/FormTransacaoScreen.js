@@ -120,7 +120,11 @@ export default function FormTransacaoScreen({ navigation, route }) {
   }
 
   return (
-    <ScrollView style={styles.container} contentContainerStyle={styles.conteudo}>
+    <ScrollView
+      style={styles.container}
+      contentContainerStyle={styles.conteudo}
+      keyboardShouldPersistTaps="handled"
+    >
       {erro ? (
         <View style={styles.caixaErro}>
           <Text style={styles.textoErro}>{erro}</Text>
