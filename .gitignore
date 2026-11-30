@@ -6,5 +6,6 @@ frontend/.expo/
 frontend/dist/
 .idea/
 .vscode/
+*.iml
 *.log
 .DS_Store
