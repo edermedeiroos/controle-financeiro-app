@@ -45,6 +45,9 @@ public class CategoriaService {
         if (transacaoRepository.existsByCategoriaId(id)) {
             throw new IllegalStateException("Não é possível excluir uma categoria vinculada a transações.");
         }
+        if (transacaoRepository.countTotalByCategoriaId(id) > 0) {
+            throw new IllegalStateException("Não é possível excluir esta categoria pois ela possui transações no histórico de exclusões.");
+        }
         categoriaRepository.deleteById(id);
     }
 }
